@@ -39,7 +39,7 @@ Processe "tempo" "milissegundos_atuais" retornando um número denominado agora.
 Escreva a cor para a saída padrão.
 ```
 
-Outras funções podem ser registradas diretamente em `Interpretador.funcoesExternas`. Um levantamento completo das 210 funções da API do Windows usadas pelo compilador original (PAL-1000) e sua viabilidade em navegadores pode ser consultado em [`documentacao/api-windows.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/documentacao/api-windows.md), e o plano de desacoplamento completo está em [`planos/06-desacoplamento-windows-e-alternativas-agnosticas.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/planos/06-desacoplamento-windows-e-alternativas-agnosticas.md).
+Outras funções podem ser registradas diretamente em `Interpretador.funcoesExternas`. Um levantamento completo das 210 funções da API do Windows usadas pelo compilador original (PAL-1000) e sua viabilidade em navegadores pode ser consultado em [`documentacao/api-windows.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/documentacao/api-windows.md) no repositório principal.
 
 # Trabalhando com instruções hexadecimais (`Decodifique`)
 
