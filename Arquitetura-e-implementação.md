@@ -23,7 +23,7 @@ import { Interpretador, PipelineResolucao } from '@designliquido/portugues-puro'
 import { ProgramaResolvidoInterface } from '@designliquido/portugues-puro/interfaces';
 
 const programa: ProgramaResolvidoInterface = new PipelineResolucao().executar([
-    'Atribua "João" para uma string denominada nome.',
+    'Atribua "João" para um texto denominado nome.',
     'Escreva o nome.'
 ]);
 

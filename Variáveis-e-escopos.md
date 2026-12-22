@@ -30,7 +30,7 @@ Exemplos:
 ```
 A raiz de dois é uma fração igual a 99/70.
 O número pi é uma fração igual a 355/113.
-O servidor SMTP é uma string igual a "localhost".
+O servidor SMTP é um texto igual a "localhost".
 As aspas duplas são um byte igual a 34.
 ```
 
@@ -46,7 +46,7 @@ Exemplos:
 
 ```
 Atribua 0 para um número denominado total.
-Atribua "João" para uma string denominada nome do usuário.
+Atribua "João" para um texto denominado nome do usuário.
 Ative um sinalizador denominado status.
 Atribua $DEADBEEF para uma cifra hexadecimal denominada exemplo.
 ```
@@ -56,7 +56,7 @@ Atribua $DEADBEEF para uma cifra hexadecimal denominada exemplo.
 Uma vez que uma variável local foi declarada em uma instrução, ela passa a fazer parte do contexto de ideias da rotina. Nas instruções seguintes, é possível referenciar essa variável usando o artigo definido correspondente (`o`, `a`, `os`, `as`):
 
 ```
-Atribua "João" para uma string denominada nome.
+Atribua "João" para um texto denominado nome.
 Escreva o nome.
 ```
 
@@ -65,25 +65,25 @@ Escreva o nome.
 É possível criar uma variável local sem definir explicitamente um nome para ela:
 
 ```
-Atribua "João" para uma string.
+Atribua "João" para um texto.
 ```
 
 Ao processar essa linha, a linguagem executa os seguintes passos:
 
-1. Busca o tipo informado no catálogo de tipos (neste caso, `string`).
-2. Ao encontrá-lo, atribui o próprio nome do tipo (`string`) como nome da variável local.
+1. Busca o tipo informado no catálogo de tipos (neste caso, `texto`; o sinônimo `string` herdado do compilador original também é aceito).
+2. Ao encontrá-lo, atribui o próprio nome do tipo (`texto`) como nome da variável local.
 3. Inicializa a variável com o valor informado (`"João"`).
 
 Esse recurso também funciona quando o nome do tipo possui qualificadores ou modificadores derivados de um tipo já existente:
 
 ```
-Atribua "José" para uma segunda string.
-Atribua "Maria" para uma nova string.
-Atribua "Paulo" para uma outra string.
-Atribua "Marcos" para uma quinta string.
+Atribua "José" para um segundo texto.
+Atribua "Maria" para um novo texto.
+Atribua "Paulo" para um outro texto.
+Atribua "Marcos" para um quinto texto.
 ```
 
-Quando o nome completo (por exemplo, `segunda string`) não é encontrado diretamente no catálogo de tipos, o motor reduz o nome recursivamente da esquerda para a direita até encontrar um tipo conhecido (`string`), utilizando a expressão completa como nome da variável local.
+Quando o nome completo (por exemplo, `segundo texto`) não é encontrado diretamente no catálogo de tipos, o motor reduz o nome recursivamente da esquerda para a direita até encontrar um tipo conhecido (`texto`), utilizando a expressão completa como nome da variável local.
 
 # Escopo e ocultação de nomes
 

@@ -2,8 +2,8 @@ A **Biblioteca padrão** reúne definições de tipos, variáveis globais e roti
 
 Entre os recursos presentes na biblioteca padrão estão:
 
-* **Tipos e estruturas fundamentais:** `ponteiro`, `word`, `número`, `fração`, `numeral misto`, `caractere`, `string`, `subtexto`, `percorredor`, `lista` e `cor`;
-* **Strings e texto:** concatenação, buscas, cortes, conversões de caixa e manipulação de subtextos;
+* **Tipos e estruturas fundamentais:** `ponteiro`, `word`, `número`, `fração`, `numeral misto`, `caractere`, `texto` (ou `string`), `subtexto`, `percorredor`, `lista` e `cor`;
+* **Textos:** concatenação, buscas, cortes, conversões de caixa e manipulação de subtextos;
 * **Operações matemáticas:** aritmética para inteiros, frações e bytes, além de trigonometria racional;
 * **Manipulação de bits:** conjunções e disjunções lógicas;
 * **Gráficos de tartaruga (*Turtle Graphics*):** comandos relativos de desenho vetorial;

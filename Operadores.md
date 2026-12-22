@@ -28,9 +28,9 @@ Multiplique <número> por <segundo número>.
 Divida <número> por <segundo número>.
 ```
 
-# Operadores de concatenação de strings
+# Operadores de concatenação de textos
 
-Para concatenar strings e outros valores textuais, utilizam-se:
+Para concatenar textos e outros valores, utilizam-se:
 
 * `junto com`
 * `seguido de`
@@ -39,8 +39,8 @@ Para concatenar strings e outros valores textuais, utilizam-se:
 Exemplos:
 
 ```
-Atribua o nome junto com o sobrenome para uma string.
-Atribua "José " seguido de "da Silva" para a string.
+Atribua o nome junto com o sobrenome para um texto.
+Atribua "José " seguido de "da Silva" para o texto.
 ```
 
 # Precedência e ordem de avaliação

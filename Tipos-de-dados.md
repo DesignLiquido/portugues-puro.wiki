@@ -3,7 +3,7 @@ Português Puro possui apenas dois tipos de dados primitivos:
 * `byte`
 * `estrutura`
 
-Todos os demais tipos da linguagem — como `número`, `fração`, `caractere`, `string`, `lista` e `ponteiro` — são tipos derivados construídos a partir desses dois tipos primitivos (axiomas e estruturas):
+Todos os demais tipos da linguagem — como `número`, `fração`, `caractere`, `texto` (ou `string`), `lista` e `ponteiro` — são tipos derivados construídos a partir desses dois tipos primitivos (axiomas e estruturas):
 
 ```
 Um ponteiro é uma estrutura com 4 bytes.
@@ -177,16 +177,16 @@ Como `pixel` deriva de `twip`, a conversão de unidade acontece automaticamente.
 Em Português Puro, a conversão de tipos é explícita:
 
 ```
-Converta o número para uma string denominada valor.
-Converta a string para um número denominado quantidade.
+Converta o número para um texto denominado valor.
+Converta o texto para um número denominado quantidade.
 ```
 
 Quando necessário, também é possível instruir o compilador a tratar um dado como se fosse de outro tipo utilizando `tal como` ou `tal qual`:
 
 ```
 Atribua o byte à cifra binária tal como [se ele fosse] um byte.
-Converta a string tal qual uma cifra hexadecimal para um texto hexadecimal.
-Converta o ponteiro para uma string tal qual uma cifra hexadecimal.
+Converta o texto tal qual uma cifra hexadecimal para um texto hexadecimal.
+Converta o ponteiro para um texto tal qual uma cifra hexadecimal.
 Destrinche a variável global tal como [se ela fosse] uma variável.
 Disjuncione logicamente o ponteiro tal como [se ele fosse] um número com o número.
 Redimensione a caixa arredondada tal como [se ela fosse] uma caixa usando a fração.

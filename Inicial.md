@@ -14,7 +14,7 @@ Existem duas implementações principais da linguagem no ecossistema:
 * **Conversão de tipos:** explícita.
 * **Paradigma:** programação estruturada.
 * **Tipos primitivos:** `byte` e `estrutura`.
-* **Outros tipos comuns:** `caractere`, `string`, `lista`, `ponteiro`, `número`, `fração`, `número hexadecimal` e `sinalizador`.
+* **Outros tipos comuns:** `caractere`, `texto` (ou `string`), `lista`, `ponteiro`, `número`, `fração`, `número hexadecimal` e `sinalizador`.
 * **Sensível a maiúsculas e minúsculas:** não.
 
 # Componentes internos
@@ -74,7 +74,7 @@ Também é possível editar, compilar e executar programas diretamente pelo ambi
 Em Português Puro, cada declaração é escrita como uma frase terminada em ponto final (`.`):
 
 ```
-Atribua "João" para uma string denominada nome.
+Atribua "João" para um texto denominado nome.
 Escreva o nome.
 ```
 
@@ -100,7 +100,7 @@ A seguir, temos uma sugestão de quais tópicos seguir para um aprendizado seque
 2. [Variáveis e escopos](https://github.com/DesignLiquido/portugues-puro/wiki/Vari%C3%A1veis-e-escopos): declarações globais, variáveis locais, variáveis não nomeadas e ocultação de nomes;
 3. [Tipos de dados](https://github.com/DesignLiquido/portugues-puro/wiki/Tipos-de-dados): valores numéricos, sinalizadores, ponteiros, conversão e criação de novos tipos;
 4. [Estruturas e uniões de dados](https://github.com/DesignLiquido/portugues-puro/wiki/Estruturas-e-uni%C3%B5es-de-dados): definição de estruturas, campos, uniões e campos computados;
-5. [Strings e caracteres](https://github.com/DesignLiquido/portugues-puro/wiki/Strings-e-caracteres): textos, caracteres nomeados, subtextos e percorredores;
+5. [Textos e caracteres](https://github.com/DesignLiquido/portugues-puro/wiki/Textos-e-caracteres): textos (`texto` / `string`), caracteres nomeados, subtextos e percorredores;
 6. [Listas duplamente vinculadas](https://github.com/DesignLiquido/portugues-puro/wiki/Listas-duplamente-vinculadas): criação, iteração e destruição de listas;
 7. [Operadores](https://github.com/DesignLiquido/portugues-puro/wiki/Operadores): operadores aritméticos, relacionais, lógicos e tabela de precedência;
 8. [Laços e desvios condicionais](https://github.com/DesignLiquido/portugues-puro/wiki/La%C3%A7os-e-desvios-condicionais): `se`, laços com `itere`/`reitere`, `pare`, `recomece` e cuidados com memória;

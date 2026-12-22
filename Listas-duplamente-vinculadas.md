@@ -6,7 +6,7 @@ Você pode declarar listas em Português Puro com a seguinte sintaxe:
 
 ```
 A Bíblia é uma lista com uns versos.
-Um verso é uma lista com uma string.
+Um verso é uma lista com um texto.
 ```
 
 Internamente, o compilador expande declarações desse tipo para estruturas encadeadas equivalentes a:
@@ -21,7 +21,7 @@ Um verso é um ponteiro para uma estrutura de versos.
 Uma estrutura de versos é uma estrutura com
   Um verso denominado próximo verso,
   Um verso denominado verso anterior e
-  Uma string.
+  Um texto.
 ```
 
 # Operações da biblioteca padrão
@@ -71,7 +71,7 @@ Um campo de estrutura é uma estrutura com
   Um sinalizador de empilhamento.
 
 Uma unidade semântica é uma lista com
-  Uma string,
+  Um texto,
   Um tipo (referência),
   Uma variável (referência),
   Um tipo atual (referência),

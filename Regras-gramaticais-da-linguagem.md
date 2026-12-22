@@ -6,7 +6,7 @@ Na língua portuguesa, a preposição `de` (e suas contrações `do`, `da`, `dos
 
 ```
 \ Definição de tipos
-Uma mensagem de erro é uma string.
+Uma mensagem de erro é um texto.
 Uma contagem de nomes é uma contagem.
 Um trecho de listagem é um trecho.
 Um endereço do arquivo é um endereço completo.
@@ -14,7 +14,7 @@ Um nome da DLL é um nome.
 
 \ Variáveis globais
 O botão do mouse é um botão.
-O texto de espaço é uma string igual a " ".
+O texto de espaço é um texto igual a " ".
 ```
 
 Por esse motivo, dentro de identificadores, `de`, `do`, `da`, `dos` e `das` são aceitos como parte do nome.
@@ -33,8 +33,8 @@ Ao chamar essa rotina, em vez de usar `da` (que se confundiria com parte de um i
 
 ```
 Defina o tipo dessa unidade semântica.
-Remova os caracteres ignoráveis no final dessa string.
-Remova as aspas dessa string.
+Remova os caracteres ignoráveis no final desse texto.
+Remova as aspas desse texto.
 Inverta o sinal desse número.
 ```
 

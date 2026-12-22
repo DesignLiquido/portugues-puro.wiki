@@ -11,7 +11,7 @@ A sintaxe para declarar uma estrutura em Português Puro é:
 Exemplo:
 
 ```
-Uma string é uma estrutura com
+Um texto é uma estrutura com
   Um caractere inicial e
   Um caractere final.
 ```
@@ -27,7 +27,7 @@ No exemplo acima, os campos não foram explicitamente nomeados — isso só func
 Onde `<separador>` pode ser `,`, `e` ou `.` (no último campo). Exemplo:
 
 ```
-Uma string é uma estrutura com
+Um texto é uma estrutura com
   Um ponteiro denominado caractere inicial e
   Um ponteiro denominado caractere final.
 ```

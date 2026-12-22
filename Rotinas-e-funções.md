@@ -107,10 +107,10 @@ Os verbos `ser` e `estar` (e suas conjugações, como `é`, `for`, `estiver`) s�
 Uma mesma rotina pode possuir múltiplos cabeçalhos alternativos separados por ponto e vírgula (`;`), terminando o último cabeçalho em dois-pontos (`:`):
 
 ```
-Rotina para que se adicione zeros no final de uma string até chegar em um número;
-Rotina para que se insira zeros no final de uma string até chegar em um número;
-Rotina para que se posponha zeros para uma string até alcançar um número;
-Rotina para que se acrescente zeros para uma string até chegar em um número:
+Rotina para que se adicione zeros no final de um texto até chegar em um número;
+Rotina para que se insira zeros no final de um texto até chegar em um número;
+Rotina para que se posponha zeros para um texto até alcançar um número;
+Rotina para que se acrescente zeros para um texto até chegar em um número:
   ...
 ```
 
@@ -137,7 +137,7 @@ Qualificadores não são comentários nem parâmetros: ao chamar uma rotina decl
 
 ```
 Centralize a caixa na segunda caixa (horizontalmente).
-Converta o valor para uma string (hexadecimal).
+Converta o valor para um texto (hexadecimal).
 Ordene a lista (crescentemente).
 ```
 
@@ -163,7 +163,7 @@ Rotina para que se adicione um número denominado primeiro número para um segun
 Ao resolver uma chamada de rotina, a busca procura a correspondência mais específica disponível:
 
 1. Tenta uma correspondência exata com a assinatura chamada.
-2. Caso não encontre, reduz os tipos dos argumentos para seus tipos ancestrais da esquerda para a direita (por exemplo, `primeiro nome -> nome -> string`) e considera sinônimos de preposições (`com`, `usando`, `desde`).
+2. Caso não encontre, reduz os tipos dos argumentos para seus tipos ancestrais da esquerda para a direita (por exemplo, `primeiro nome -> nome -> texto`) e considera sinônimos de preposições (`com`, `usando`, `desde`).
 3. Escolhe a rotina compatível que exigir o menor número de reduções.
 
 # Passagem por referência: `Preserve` e `original`

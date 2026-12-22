@@ -72,13 +72,13 @@ Rotina para que se preencha as linhas e colunas:
   Atribua 1 para um número denominado coluna.
   Itere.
     Se a linha for maior ou igual a 3, pare.
-    Atribua "" para uma string denominada texto da linha.
+    Atribua "" para um texto denominado texto da linha.
     Preencha a coluna usando a linha e o texto da linha.
     Adicione 1 para a linha.
     Escreva o texto da linha no console.
   Reitere.
 
-Rotina para que se preencha uma coluna usando uma linha e uma string denominada texto da linha:
+Rotina para que se preencha uma coluna usando uma linha e um texto denominado texto da linha:
   Itere.
     Se a coluna for maior ou igual a 4, pare.
     Acrescente a linha junto com a coluna para o texto da linha.
@@ -96,7 +96,7 @@ Variáveis locais declaradas dentro de um laço continuam existindo no escopo da
 Rotina para que se execute o programa:
   Inicialize os componentes.
   Itere.
-    Atribua "João" para uma string denominada nome.
+    Atribua "João" para um texto denominado nome.
     Se o nome for "João", pare.
   Reitere.
   Escreva o nome para StdOut. \ `nome` continua acessível aqui
