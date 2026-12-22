@@ -18,20 +18,28 @@ Quando a função devolve um resultado, utiliza-se `retornando` para armazená-l
 Processe "user32.dll" "GetClipboardData" com o formato de texto retornando um número identificador.
 ```
 
-## Suporte em `@designliquido/portugues-puro`
+## Suporte em `@designliquido/portugues-puro` e módulos agnósticos
 
 No interpretador em TypeScript (`@designliquido/portugues-puro`), chamadas `Processe` são roteadas para um mapa de funções externas (`Interpretador.funcoesExternas`).
 
-Por padrão (`funcoesExternasPadrao()` em `fontes/interpretador/funcoes-externas.ts`), já estão emuladas funções que não dependem de estado nativo do Windows:
+Para reduzir a dependência do Windows, além dos equivalentes legados de `kernel32.dll` e `user32.dll`, `funcoesExternasPadrao()` em `fontes/interpretador/funcoes-externas.ts` oferece **módulos lógicos agnósticos de plataforma**:
 
-* `kernel32.dll/MulDiv`
-* `kernel32.dll/GetTickCount`
-* `kernel32.dll/Sleep`
-* `kernel32.dll/GetLastError`
-* `kernel32.dll/Beep`
-* `user32.dll/MessageBeep`
+* `sistema/multiplicar_dividir` (equivalente a `kernel32.dll/MulDiv`)
+* `sistema/ultimo_erro` (equivalente a `kernel32.dll/GetLastError`)
+* `tempo/milissegundos_atuais` (equivalente a `kernel32.dll/GetTickCount`)
+* `tempo/aguardar` (equivalente a `kernel32.dll/Sleep`)
+* `audio/bipe` (equivalente a `kernel32.dll/Beep` e `user32.dll/MessageBeep`)
+* `cores/hsl_para_rgb` (conversão HSL 0–240 para RGB sem depender de `shlwapi.dll/ColorHLSToRGB`)
 
-Outras funções podem ser registradas diretamente em `Interpretador.funcoesExternas`. Um levantamento completo das 210 funções da API do Windows usadas pelo compilador original (PAL-1000) e sua viabilidade em navegadores pode ser consultado em [`documentacao/api-windows.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/documentacao/api-windows.md) no repositório principal.
+Exemplo usando módulos agnósticos:
+
+```
+Processe "cores" "hsl_para_rgb" com 0 e 120 e 240 retornando uma cor.
+Processe "tempo" "milissegundos_atuais" retornando um número denominado agora.
+Escreva a cor para a saída padrão.
+```
+
+Outras funções podem ser registradas diretamente em `Interpretador.funcoesExternas`. Um levantamento completo das 210 funções da API do Windows usadas pelo compilador original (PAL-1000) e sua viabilidade em navegadores pode ser consultado em [`documentacao/api-windows.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/documentacao/api-windows.md), e o plano de desacoplamento completo está em [`planos/06-desacoplamento-windows-e-alternativas-agnosticas.md`](https://github.com/DesignLiquido/portugues-puro/blob/principal/planos/06-desacoplamento-windows-e-alternativas-agnosticas.md).
 
 # Trabalhando com instruções hexadecimais (`Decodifique`)
 

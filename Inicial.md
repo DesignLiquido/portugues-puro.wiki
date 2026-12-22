@@ -5,7 +5,20 @@ Português Puro é uma linguagem de programação de alto nível que busca instr
 Existem duas implementações principais da linguagem no ecossistema:
 
 * O [Português Puro original](https://github.com/leonelsanchesdasilva/Portugues-Puro), um compilador nativo para Windows (x86) acompanhado pelo ambiente integrado [PAL-1000](https://github.com/elenderg/PAL-1000), escrito 100% em Português Puro.
-* O núcleo [`@designliquido/portugues-puro`](https://github.com/DesignLiquido/portugues-puro), mantido pela [Design Líquido](https://github.com/DesignLiquido) em TypeScript para Node.js e navegadores, que implementa a análise léxica, a análise sintática, a resolução de tipos e a interpretação da linguagem, além de servir de base para o compilador [`@designliquido/portugues-puro-llvm`](https://github.com/DesignLiquido/portugues-puro-llvm).
+* O ecossistema mantido pela [Design Líquido](https://github.com/DesignLiquido), composto pelo núcleo [`@designliquido/portugues-puro`](https://github.com/DesignLiquido/portugues-puro) em TypeScript (Node.js e navegadores), pelo compilador nativo multiplataforma [`@designliquido/portugues-puro-llvm`](https://github.com/DesignLiquido/portugues-puro-llvm) e pelas demonstrações WebAssembly em [`@designliquido/portugues-puro-wasm-demos`](https://github.com/DesignLiquido/portugues-puro-wasm-demos).
+
+## Diferenças entre o repositório original e os repositórios da Design Líquido
+
+Enquanto o repositório original é acoplado ao Windows x86 (Win32 API, `windows-1252` e código de máquina via `Decodifique`), os repositórios da Design Líquido buscam tornar a linguagem **agnóstica de plataforma** e mais idiomática em português:
+
+| Aspecto | Português Puro original | Ecossistema Design Líquido |
+| --- | --- | --- |
+| **Execução e alvos** | Apenas Windows x86 (`.exe` nativo) | Interpretador JS/TS (Node.js e navegador), LLVM (`windows-x64`, `linux-x64`, `macos-arm64`) e WebAssembly (`wasm32-wasi`, `wasm32-freestanding`) |
+| **Tipo textual** | `string` | `texto` como tipo preferencial (`string` mantido como sinônimo) |
+| **Remoção de ruído** | `Remova inicial noise...` | Aceita `Remova o ruído inicial...` e `Remova ruído inicial...` (além da forma original) |
+| **Saída de console** | `Escreva ... para StdOut.` | Aceita `Escreva ... para a saída padrão.`, `no console.` e `para a saída de erro.` (além de `StdOut`/`StdErr`) |
+| **Módulos externos (`Processe`)** | Apenas DLLs Win32 (`kernel32.dll`, `user32.dll`, `shlwapi.dll`, `gdi32.dll`) | Módulos lógicos agnósticos (`sistema`, `tempo`, `audio`, `cores`) no interpretador e mapeamento automático para WASI/Canvas no WASM |
+| **Codificação** | Fixa em `windows-1252` | Configurável (`windows-1252` por padrão para legado ou `utf-8` via `OpcoesInterpretador`) |
 
 ## Características da linguagem
 

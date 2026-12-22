@@ -28,9 +28,11 @@ const programa: ProgramaResolvidoInterface = new PipelineResolucao().executar([
 ]);
 
 if (programa.erros.length === 0) {
-    await new Interpretador(console.log).interpretar(programa.declaracoes);
+    await new Interpretador(console.log, { codificacao: 'utf-8' }).interpretar(programa.declaracoes);
 }
 ```
+
+O segundo parâmetro opcional de `Interpretador` (`OpcoesInterpretador`) permite configurar `codificacao` como `'utf-8'` ou `'windows-1252'` (padrão mantido para compatibilidade com arquivos `.pop` originais).
 
 O objeto `ProgramaResolvidoInterface` devolvido por `PipelineResolucao.executar()` contém:
 
