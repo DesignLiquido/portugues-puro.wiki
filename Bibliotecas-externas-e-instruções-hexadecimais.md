@@ -1,20 +1,18 @@
-# Trabalhando com bibliotecas externas (`Processe`)
+# Trabalhando com bibliotecas externas (`Chame a função` / `Processe`)
 
-Para chamar funções de bibliotecas dinâmicas externas (como DLLs do Windows), utiliza-se a palavra-chave `Processe`, seguida pelo nome da biblioteca e pelo nome da função (*case-sensitive*), ambos entre aspas duplas:
+Para chamar funções de bibliotecas externas (ou módulos agnósticos de plataforma), a sintaxe atual recomendada utiliza `Chame a função "<função>" da biblioteca "<biblioteca>"`:
+
+```
+Chame a função "CloseClipboard" da biblioteca "user32.dll".
+Chame a função "OpenClipboard" da biblioteca "user32.dll" com a janela principal do programa.
+Chame a função "GetClipboardData" da biblioteca "user32.dll" com o formato de texto solicitando um número identificador.
+```
+
+A forma clássica com `Processe` (onde a biblioteca aparece antes da função e o retorno usa `retornando`) também continua suportada:
 
 ```
 Processe "user32.dll" "CloseClipboard".
-```
-
-Quando a função espera argumentos, eles são passados após `com`:
-
-```
 Processe "user32.dll" "OpenClipboard" com a janela principal do programa.
-```
-
-Quando a função devolve um resultado, utiliza-se `retornando` para armazená-lo em uma variável:
-
-```
 Processe "user32.dll" "GetClipboardData" com o formato de texto retornando um número identificador.
 ```
 
@@ -34,8 +32,8 @@ Para reduzir a dependência do Windows, além dos equivalentes legados de `kerne
 Exemplo usando módulos agnósticos:
 
 ```
-Processe "cores" "hsl_para_rgb" com 0 e 120 e 240 retornando uma cor.
-Processe "tempo" "milissegundos_atuais" retornando um número denominado agora.
+Chame a função "hsl_para_rgb" da biblioteca "cores" com 0 e 120 e 240 solicitando uma cor.
+Chame a função "milissegundos_atuais" da biblioteca "tempo" solicitando um número denominado agora.
 Escreva a cor para a saída padrão.
 ```
 
